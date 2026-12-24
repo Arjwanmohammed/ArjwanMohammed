@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./profile-banner.png" width="100%" alt="Arjwan Mohammed - AI and Machine Learning Banner"/>
+<img src="./5866258430044082765.jpg" width="100%" alt="Arjwan Mohammed - AI and Machine Learning Banner"/>
 
 # Hi, I'm Arjwan Mohammed 👋
 
